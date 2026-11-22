@@ -111,6 +111,13 @@ evm-transactions-tools ->
   evm-contracts-tools
 ```
 
+Up so far only the
+[`erc20-tools`](
+  https://github.com/themartiancompany/erc20-tools/tree/master/package.json)
+optional dependency seems to have
+a particularly complicated
+`override`.
+
 This documentation is released under the terms
 of the GNU Affero General Public License
 version 3.
