@@ -28,7 +28,7 @@
 
 
 =====================================================================
-Ethereum Virtual Machine File System (EVMFS) documentation authors
+LibEVM documentation authors
 =====================================================================
 
 * Pellegrino Prevete
