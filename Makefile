@@ -77,7 +77,6 @@ build-doc:
 	# fi
 	cp \
 	  -r \
-	  "media" \
 	  $(DOCS_MD_FILES) \
 	  $(DOCS_RST_FILES) \
 	  *".html" \
@@ -165,8 +164,7 @@ build-gh-pages:
 	  "$${PWD}/"*.md; \
 	git \
 	  add \
-	    *".html" \
-	    "media"; \
+	    *".html"; \
 	git \
  	  commit \
 	    -a \
