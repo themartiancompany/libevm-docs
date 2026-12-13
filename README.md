@@ -38,15 +38,27 @@
   </a>
 </div>
 
+The LibEVM library allows to easily build GNU Bash and
+Javascript applications interacting
+with smart contracts deployed on EVM blockchain networks.
+
+The LibEVM has been designed to be used with the
+[Crash Bash](
+  https://github.com/themartiancompany/crash-bash)
+and
+[Crash Javascript](
+  https://github.com/themartiancompany/crash-js)
+libraries.
+
 - [Contract deployments](
     ContractDeployments.md)
 
 - [Development](
     Development.md)
 
-- [Documentatino authors](
+- [Documentation authors](
     Authors.rst)
 
-This documentation is released under the terms
-of the GNU Affero General Public License
-version 3.
+This documentation is released under the terms of the
+[GNU Affero General Public License version 3](
+  COPYING).
