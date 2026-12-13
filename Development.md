@@ -118,6 +118,14 @@ optional dependency seems to have
 a particularly complicated
 `override`.
 
+### See also
+
+- [Contracts deployment](
+    Contracts deployment.md)
+
+[Documentation homepage](
+  README.md)
+
 This documentation is released under the terms
 of the GNU Affero General Public License
 version 3.

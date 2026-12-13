@@ -44,6 +44,9 @@
 - [Development](
     Development.md)
 
+- [Documentatino authors](
+    Authors.rst)
+
 This documentation is released under the terms
 of the GNU Affero General Public License
 version 3.

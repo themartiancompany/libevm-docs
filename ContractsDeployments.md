@@ -37,6 +37,13 @@ at the same time, in order to allow for seamless
 development of browsers and native applications
 at the same time.
 
+### See also
+
+- [Development](
+    Development.md)
+
+[Documentation homepage](
+  README.md)
 
 This documentation is released under the terms
 of the GNU Affero General Public License
