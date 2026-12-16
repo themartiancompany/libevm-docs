@@ -32,7 +32,7 @@
   <a
      href="https://github.com/themartiancompany/libevm">
     <img
-       src="https://raw.githubusercontent.com/themartiancompany/libevm-data/dc70ed554eac6b9d5f0f7cff91b323c137dc1d72/libevm.png"
+       src="https://libevm.data.humaninstrumentalityproject.org/libevm-wide.png"
        width="500"
     />
   </a>
@@ -55,6 +55,9 @@ libraries.
 
 - [Development](
     Development.md)
+
+- [Program manuals](
+    https://libevm.man.humaninstrumentalityproject.org)
 
 - [Documentation authors](
     Authors.rst)
