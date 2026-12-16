@@ -250,7 +250,7 @@ build-gh-pages:
 	  -C \
 	    "build" \
 	  pull \
-	    "origin" \
+	    "origin-$(_GITHUB_NS)" \
 	      "gh-pages" || \
 	true; \
 	cd \
