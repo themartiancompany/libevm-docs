@@ -50,6 +50,11 @@ and
   https://github.com/themartiancompany/crash-js)
 libraries.
 
+Internally, the library uses the
+[Ethers](
+  https://github.com/ethers-io/ethers.js)
+library.
+
 - [Contract deployments](
     ContractDeployments.md)
 
