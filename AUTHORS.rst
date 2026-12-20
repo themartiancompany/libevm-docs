@@ -43,5 +43,5 @@ LibEVM documentation authors
   * e-mail: `truocolo@aol.com <mailto:truocolo@aol.com>`_
 
 
-The LibEVM library is released under the terms of the
+The LibEVM library documentation is released under the terms of the
 GNU Affero General Public License version 3.
