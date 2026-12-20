@@ -30,7 +30,7 @@
 <div
    align="center">
   <a
-     href="https://github.com/themartiancompany/libevm">
+     href="https://libevm.humaninstrumentalityproject.org">
     <img
        src="https://libevm.data.humaninstrumentalityproject.org/libevm-wide.png"
        width="500"
@@ -44,10 +44,10 @@ with smart contracts deployed on EVM blockchain networks.
 
 The LibEVM has been designed to be used with the
 [Crash Bash](
-  https://github.com/themartiancompany/crash-bash)
+  https://crash-bash.humaninstrumentalityproject.org)
 and
 [Crash Javascript](
-  https://github.com/themartiancompany/crash-js)
+  https://crash-js.humaninstrumentalityproject.org)
 libraries.
 
 Internally, the library uses the
@@ -64,9 +64,12 @@ library.
 - [Program manuals](
     https://libevm.man.humaninstrumentalityproject.org)
 
-- [Documentation authors](
-    Authors.rst)
+### License
 
 This documentation is released under the terms of the
 [GNU Affero General Public License version 3](
   COPYING).
+
+- [Documentation authors](
+    AUTHORS.rst)
+
